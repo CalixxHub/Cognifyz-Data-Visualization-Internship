@@ -14,7 +14,6 @@ This repository contains the work completed for the Cognifyz Technologies Data V
 Cognifyz_Data_Visualization_Internship/
 ├── 01_Dataset/
 │   ├── Data_set 2.csv
-│   └── Data_set 2_Original_Backup.csv
 ├── 02_Level_1_Beginner/
 │   ├── Task_1_Gender_Analysis.xlsx
 │   └── Task_2_Investment_Preferences.xlsx
