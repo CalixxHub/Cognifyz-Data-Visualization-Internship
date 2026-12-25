@@ -1,0 +1,13 @@
+Project: Data Visualization Using Microsoft Excel
+Organization: Cognifyz Technologies
+
+This project contains six Excel tasks completed across three levels:
+1. Gender distribution analysis.
+2. Investment avenues and reasons for investment choices.
+3. Savings objectives and sources of investment information.
+4. Investment duration and expected returns.
+5. Correlation analysis using age, duration categories, and expected-return categories.
+6. Interactive dashboard using PivotCharts and slicers.
+
+Dataset size: 40 respondents.
+Tools: Microsoft Excel, formulas, PivotCharts, and slicers.
